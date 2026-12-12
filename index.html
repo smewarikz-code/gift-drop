@@ -14,6 +14,15 @@
       <section class="featured"><div class="featured-glow"></div><div class="case-art" aria-hidden="true"><div class="case-spark">✦</div><div class="case-box">🎁</div></div><div class="featured-copy"><span class="pill">ЕЖЕДНЕВНЫЙ БОНУС</span><h2>Стартовый кейс</h2><p>Один бесплатный кейс каждый день</p><button id="free-open" class="primary">Открыть бесплатно <span>→</span></button></div></section>
       <div class="section-head"><div><p class="eyebrow">ВЫБИРАЙ СВОЙ ШАНС</p><h2>Коллекция кейсов</h2></div><span class="muted">3 кейса</span></div>
       <section class="cases" id="cases"></section>
+      <section class="catalog-section" id="gift-catalog">
+        <div class="section-head"><div><p class="eyebrow">МИР TELEGRAM-ПОДАРКОВ</p><h2>Каталог подарков</h2></div><span class="muted">Обзор</span></div>
+        <p class="catalog-note">Обычные и коллекционные подарки. Каталог ниже — демонстрационный обзор; актуальный полный список и изображения подключаются через официальный API.</p>
+        <div class="catalog-tabs"><button class="catalog-tab active" data-kind="all">Все</button><button class="catalog-tab" data-kind="regular">Обычные</button><button class="catalog-tab" data-kind="collectible">Коллекционные</button></div>
+        <input class="catalog-search" id="catalog-search" type="search" placeholder="Поиск подарка или коллекции…" aria-label="Поиск подарков">
+        <div class="catalog-filters"><button class="filter-chip active" data-rarity="all">Любая редкость</button><button class="filter-chip" data-rarity="Редкий">Редкие</button><button class="filter-chip" data-rarity="Эпический">Эпические</button><button class="filter-chip" data-rarity="Легендарный">Легендарные</button></div>
+        <div id="gift-catalog-grid" class="gift-catalog-grid"></div>
+        <p class="catalog-footnote">Здесь не продаются и не выдаются настоящие подарки Telegram. Выпадения в кейсах Gift Drop остаются виртуальными.</p>
+      </section>
       <section class="section-head inventory-head"><div><p class="eyebrow">ТВОИ НАХОДКИ</p><h2>Моя коллекция</h2></div><span class="count" id="item-count">0 предметов</span></section>
       <section id="inventory" class="inventory"><div class="empty">🎁<b>Пока пусто</b><span>Открой первый кейс, чтобы получить подарок.</span></div></section>
     </main>
